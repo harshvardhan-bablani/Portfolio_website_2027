@@ -59,7 +59,7 @@ export const PROFILE = {
   location: 'Delhi, India',
   email: 'harshvardhanbablani@gmail.com',
   phone: '+91 9625232343',
-  resumePath: '/assets/aistudio/harshvardhan_dec_2026_e8cd3e59.pdf',
+  resumePath: '/resume.pdf',
   github: 'https://github.com/harshvardhan-bablani',
   linkedin: 'https://www.linkedin.com/in/harshvardhan-bablani-865688303',
 };
