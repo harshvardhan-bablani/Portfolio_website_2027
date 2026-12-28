@@ -134,7 +134,6 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     rankValue: 'National Finalist',
     poolLabel: 'Venue',
     poolValue: 'IIT Bombay',
-    percentileFill: 96,
     summary: 'Selected for national finale in probability and game theory.',
     detailOverview:
       'National probability, combinatorics, and game theory competition co-hosted by IIT Bombay and Jane Street, culminating in an on-campus finale for top qualifiers.',
@@ -435,7 +434,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     period: 'Nov 2026 – Present',
     location: 'India',
     highlightMetric: '650+ Members · 150+ Users',
-    logoPath: '/assets/aistudio/logo_f359f407.png',
+    logoPath: '/assets/codegram-logo.jpg',
     link: 'https://codegram.co.in/',
     linkLabel: 'codegram.co.in',
     summary:

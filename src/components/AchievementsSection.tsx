@@ -239,7 +239,7 @@ function HallOfFameFrame({
           <div className="pt-2.5 border-t border-[#E3DCCD] flex items-center justify-between gap-2">
             {isCodeforces ? (
               <a
-                href="https://codeforces.com/"
+                href="https://codeforces.com/profile/harshvardhanbablani"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 px-3 py-1 text-[11.5px] font-semibold text-[#006B00] bg-[#EEF6EE] border border-[#7EB27E] rounded-[3px] hover:bg-[#008000] hover:border-[#008000] hover:text-white transition-colors whitespace-nowrap"
