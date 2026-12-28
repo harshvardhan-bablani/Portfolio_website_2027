@@ -1,8 +1,6 @@
 import { motion } from 'motion/react';
-import { ArrowRight, FileText } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { RESEARCH_ITEM } from '../data/portfolioData';
-
-const PAPER_PDF_PATH = '/assets/aistudio/paper_change_2_-_naman_goel_858d976d.pdf';
 
 interface ResearchSectionProps {
   onOpenResearchDemo: () => void;
@@ -321,16 +319,6 @@ export function ResearchSection({ onOpenResearchDemo }: ResearchSectionProps) {
                 </p>
 
                 <div className="flex flex-wrap items-center gap-2.5">
-                  <a
-                    href={PAPER_PDF_PATH}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 text-[13px] font-medium text-[#1C3520] bg-[#F3EFE6] border border-[#B7AC96] rounded-[4px] hover:border-[#1C3520] hover:bg-[#EAE4D7] transition-colors whitespace-nowrap shrink-0"
-                  >
-                    <FileText className="w-3.5 h-3.5" aria-hidden="true" />
-                    <span>Read Paper</span>
-                  </a>
-
                   <button
                     type="button"
                     onClick={onOpenResearchDemo}
